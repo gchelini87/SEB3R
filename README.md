@@ -54,4 +54,4 @@ Please make sure your dataset follows the following format:
 We understand the instructions above may not be exhaustive. For bug-related questions (e.g crashes), please open an issue, otherwise drop us an email and we will assist you.
 
 # New Paper!!!
-Using SEB3R, we mapped long-term consequences of early postnatal stress in rodents, proposing an new opinion on how the gene-environment interaction affects naturalistic behavior. Find it here (https://doi.org/10.1038/s41398-026-04281-2)
+Using SEB3R, we mapped long-term consequences of early postnatal stress in rodents, proposing a new opinion on how the gene-environment interaction affects naturalistic behavior. Find it here (https://doi.org/10.1038/s41398-026-04281-2)
