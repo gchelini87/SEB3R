@@ -4,7 +4,7 @@ The SeB3R framework allows you to automate and standardize ethologically-driven 
 
 In short, it allows for automatic between- and within-groups posture and body module labelling of mice data starting from already-tracked frames; this is accomplished through a 2-step k-means clustering: from the 3D position of the mice skeleton we identify N subject-specific behavioural clusters. After some analysis, the user can reforce the analysis to make all subjects be reclassified on a constant K number of behavioural modules, and obtain tagged frame data that can be superimposed to the original dataset.
 
-There are very few constraints on the dataset, which are discussed below. [Our paper][(https://doi.org/10.1523/ENEURO.0514-22.2023) motivates and applies this framework on an applied use case of whisker nuisance, but any behavioral task is allowed.
+There are very few constraints on the dataset, which are discussed below. [Our paper](https://doi.org/10.1523/ENEURO.0514-22.2023) motivates and applies this framework on an applied use case of whisker nuisance, but any behavioral task is allowed.
 
 **NOTE**: tracking goes beyond the scope of this tool. We recommend DeepLabCut for this task, and also urge you to follow the dataset specifications below.
 
@@ -54,4 +54,4 @@ Please make sure your dataset follows the following format:
 We understand the instructions above may not be exhaustive. For bug-related questions (e.g crashes), please open an issue, otherwise drop us an email and we will assist you.
 
 # New Paper!!!
-Using SEB3R, we mapped long-term consequences of early postnatal stress in rodents, proposing an new opinion on how the gene-environment interaction affects naturalistic behavior. Find it here: (https://doi.org/10.1038/s41398-026-04281-2)
+Using SEB3R, we mapped long-term consequences of early postnatal stress in rodents, proposing an new opinion on how the gene-environment interaction affects naturalistic behavior. Find it here (https://doi.org/10.1038/s41398-026-04281-2)
